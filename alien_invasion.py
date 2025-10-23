@@ -81,8 +81,6 @@ class AlienInvasion:
                  self.sb.prep_level()
                
 
-              
-     
        def _update_aliens(self):
             """ Check if the fleet is at an edge,
             then update the positions of all aliens in the fleet.
