@@ -18,9 +18,9 @@ class Settings:
         self.bullets_allowed = 5
         #Alien settings
         self.alien_speed = 1.0
-        self.fleet_drop_speed = 10
+        self.fleet_drop_speed = 6
         # How quickly the game speeds up 
-        self.speedup_scale = 1.1
+        self.speedup_scale = 1.05
         #How quickly the alien point values increase 
         self.score_scale = 1.5
         #fleet_direction of 1 represents right; -1 represents 
